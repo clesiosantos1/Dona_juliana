@@ -1,379 +1,209 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-AO">
 <head>
-<title>Dona Juliana</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
-<link rel="stylesheet" href="css/estilo.css">
-<style>
-body,h1,h2,h3,h4,h5 {font-family: "Poppins", sans-serif}
-body {font-size:16px;}
-.w3-half img{margin-bottom:-6px;margin-top:16px;opacity:0.8;cursor:pointer}
-.w3-half img:hover{opacity:1}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7a1835">
+  <title>Dona Juliana | Bolos & Doces</title>
+  <meta name="description" content="Bolos artesanais, brigadeiros e salgados feitos com carinho pela Dona Juliana.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
 </head>
-<body>{#  #}
+<body>
+  <header class="header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Dona Juliana - início">
+      <img src="img/logo11_14_211420.png" alt="Logotipo da Dona Juliana">
+      <span>Dona Juliana</span>
+    </a>
 
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
+    <nav class="nav" aria-label="Navegação principal">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#bolos">Bolos</a>
+      <a href="#outros">Especialidades</a>
+      <a href="#precos">Preços</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
 
-<!-- Sidebar/menu -->
-<nav class="w3-sidebar w3-pink w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:300px;font-weight:bold;" id="mySidebar"><br>
-  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-hide-large w3-display-topleft" style="width:100%;font-size:22px">Close Menu</a>
-  <div class="w3-container">
-    <h3 class="w3-padding-64"><img id="dona_sandra" src="./img/logo11_14_211420.png" alt="">
-    </h3>
-    
-  </div>
-  <div class="w3-bar-block">
-    <a href="#" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
-    <a href="#showcase" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Bolo</a> 
-    <a href="#services" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Serviço</a> 
-    <a href="#designers" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Outros</a> 
-    <a href="#packages" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Tabela de preço</a> 
-    <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contacto</a>
-    <span> Redes socias  <a href="#"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
-      <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
-    </svg></a></span>
-  </div>
+    <a class="header-cta" href="https://wa.me/244927152537" target="_blank" rel="noopener">Encomendar</a>
+  </header>
 
-</nav>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Feito com carinho em Angola</span>
+        <h1>Momentos doces,<br><em>para sempre especiais.</em></h1>
+        <p>Bolos artesanais preparados com ingredientes selecionados e uma pitada de amor em cada detalhe.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#bolos">Ver nosso cardápio</a>
+          <a class="button button-ghost" href="#contacto">Fazer uma encomenda</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-frame">
+          <img src="img/bolo-de-aniversario-de-chocolate.jpg" alt="Bolo de aniversário de chocolate">
+        </div>
+        <div class="hero-badge">
+          <strong>100%</strong>
+          <span>feito à mão</span>
+        </div>
+      </div>
+    </section>
 
-<!-- Top menu on small screens -->
-<header class="w3-container w3-top w3-hide-large w3-red w3-xlarge w3-padding">
-  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
-  <span>Dona Juliana</span>
-</header>
+    <section class="section" id="bolos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Nossas criações</span>
+          <h2>Bolos que encantam</h2>
+        </div>
+        <p>Receitas especiais para aniversários, celebrações e para adoçar o seu dia.</p>
+      </div>
 
-<!-- Overlay effect when opening sidebar on small screens -->
-<div class="w3-overlay w3-hide-large" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+      <div class="cake-grid">
+        <article class="cake-card">
+          <div class="card-image"><img src="img/bolo-chocolate-simples-1.jpg" alt="Bolo de chocolate"></div>
+          <div class="card-body">
+            <div><h3>Bolo de Chocolate</h3><span class="price">20k</span></div>
+            <p>Fofinho, intenso e irresistível.</p>
+          </div>
+        </article>
+        <article class="cake-card">
+          <div class="card-image"><img src="novasimagem/IMG-20230510-WA0033.jpg" alt="Bolo de abacaxi"></div>
+          <div class="card-body">
+            <div><h3>Bolo de Abacaxi</h3><span class="price">17k</span></div>
+            <p>Uma mistura fresca e delicada.</p>
+          </div>
+        </article>
+        <article class="cake-card">
+          <div class="card-image"><img src="img/bolo_de_kit_kat_4025_orig.jpg" alt="Bolo de aniversário"></div>
+          <div class="card-body">
+            <div><h3>Bolo de Aniversário</h3><span class="price">19k</span></div>
+            <p>Personalizado para celebrar a sua ocasião.</p>
+          </div>
+        </article>
+        <article class="cake-card">
+          <div class="card-image"><img src="img/Imagem WhatsApp 2024-03-24 às 22.10.03_7baaf7d4.jpg" alt="Bolo de cenoura"></div>
+          <div class="card-body">
+            <div><h3>Bolo de Cenoura</h3><span class="price">14k</span></div>
+            <p>Macio, caseiro e cheio de sabor.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-<!-- !PAGE CONTENT! -->
-<div class="w3-main" style="margin-left:340px;margin-right:40px">
+    <section class="story" id="outros">
+      <div class="story-image">
+        <img src="file:///C:/Users/clesio.santos/AppData/Roaming/Code/agentSessionData/64fadc86-6697-472f-9450-07d5792a988a/attachments/e0b77518-d5b2-409c-9651-f5a36a38d655/488984876_2699998030390721_5113323295958909514_n.jpg" alt="Dona Juliana">
+      </div>
+      <div class="story-copy">
+        <span class="eyebrow">Conheça Dona Juliana</span>
+        <h2>Culinária feita com amor e tradição</h2>
+        <p>Para a Dona Juliana, cozinhar é criar momentos de alegria. Cada bolo, doce e salgado é preparado com dedicação, ingredientes selecionados e o cuidado de quem transforma receitas em celebrações especiais.</p>
+        <div class="feature-list">
+          <div><span>01</span><strong>Brigadeiros artesanais</strong></div>
+          <div><span>02</span><strong>Salgados variados</strong></div>
+          <div><span>03</span><strong>Encomendas personalizadas</strong></div>
+        </div>
+      </div>
+    </section>
 
-  <!-- Header -->
-  <div class="w3-container" style="margin-top:80px" id="showcase">
-    <h1 class="w3-jumbo"><b>Não deixe para fazer amanhã o bolo recheado que você poderia comer hoje!</b></h1>
-    <h5 class="w3-xxxlarge w3-text-red">Bolos </5>
-    <hr style="width:50px;border:5px solid red" class="w3-round">
-  </div>
-  <!--icon de whatsapp-->
-  <a href="https://api.whatsapp.com/send?phone=927152537">
-    <img src="img/b357a82495676c6c808a7b8c818f5460-removebg-preview.png" alt="WhatsApp" class="whatsapp-icon">
+    <section class="section pricing" id="precos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Tabela simples</span>
+          <h2>Preços</h2>
+        </div>
+        <p>Valores em kwanzas abreviados. Consulte-nos para personalizações.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card featured">
+          <span class="price-label">Mais pedido</span>
+          <h3>Bolo de Chocolate</h3>
+          <div class="big-price">20k</div>
+          <p>Ideal para celebrações e encontros em família.</p>
+          <a class="button button-primary" href="#contacto">Encomendar</a>
+        </article>
+        <article class="price-card">
+          <h3>Bolo de Aniversário</h3>
+          <div class="big-price">19k</div>
+          <p>Decoração personalizada de acordo com a ocasião.</p>
+          <a class="button button-ghost" href="#contacto">Encomendar</a>
+        </article>
+        <article class="price-card">
+          <h3>Bolo de Abacaxi</h3>
+          <div class="big-price">17k</div>
+          <p>Sabor tropical, textura macia e apresentação elegante.</p>
+          <a class="button button-ghost" href="#contacto">Encomendar</a>
+        </article>
+      </div>
+
+      <div class="mini-prices">
+        <div><span>Bolo de Cenoura</span><strong>14k</strong></div>
+        <div><span>Arroz de pato</span><strong>13k</strong></div>
+        <div><span>Peito de frango recheado</span><strong>10k</strong></div>
+        <div><span>Salgados — dúzia</span><strong>4k</strong></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div>
+        <span class="eyebrow">Vamos adoçar o seu dia</span>
+        <h2>Faça sua encomenda</h2>
+        <p>Conte-nos a ocasião, o sabor e a data desejada.</p>
+      </div>
+      <form id="contactForm">
+        <label>
+          <span>Seu nome</span>
+          <input type="text" id="name" name="name" placeholder="Como podemos chamar você?" required>
+        </label>
+        <label>
+          <span>Mensagem</span>
+          <textarea id="message" name="message" rows="4" placeholder="Ex: bolo de chocolate para 20 pessoas" required></textarea>
+        </label>
+        <button type="submit" class="button button-primary">Enviar pelo WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio" aria-label="Dona Juliana - início">
+      <img src="img/logo11_14_211420.png" alt="Logotipo da Dona Juliana">
+      <span>Dona Juliana</span>
+    </a>
+    <p>© <span id="year"></span> Dona Juliana. Todos os direitos reservados.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/244927152537" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3A12.9 12.9 0 0 0 5.1 22.42L3.3 29l6.76-1.77A12.9 12.9 0 1 0 16.04 3Zm0 23.35a10.4 10.4 0 0 1-5.3-1.45l-.38-.23-4 .99 1.07-3.9-.25-.4a10.43 10.43 0 1 1 8.86 5Zm5.72-7.82c-.31-.16-1.84-.91-2.12-1.01-.29-.11-.5-.16-.71.16-.21.31-.82 1.01-1 1.22-.18.21-.37.24-.68.08-.31-.16-1.31-.48-2.5-1.54-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.26.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.79.66.75.24 1.44.21 1.98.13.6-.09 1.84-.75 2.1-1.48.26-.73.26-1.36.18-1.48-.08-.13-.29-.21-.6-.37Z"/></svg>
   </a>
 
-  <style>
-  
-    .whatsapp-icon {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease-in-out;
-  z-index: 5000;
-}
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+      document.body.classList.toggle('menu-open', open);
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('menu-open');
+    }));
 
-.whatsapp-icon:hover {
-  transform: scale(1.1);
-}
-
-  </style>
-  <!-- Photo grid (modal) -->
-  <div class="w3-row-padding">
-    <div class="w3-half">
-      <img src="img/8fee36bf950557ff9f896b9104f36907_bolo-vulcao-brigadeiro-receitas-nestle (1).jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate Preço 20 Mil">
-      <img src="img/Bolo-de-Fuba-Caseiro-Simples.jpg" style="width:100%" onclick="onClick(this)" alt="Bolo de cenoura ">
-      <img src="img/bolo-de-aniversario-de-chocolate.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate Preço 20 Mil">
-    </div>
-
-    <div class="w3-half"> 
-      <img src="img/bolo-chocolate-simples-1.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate Preço 20 Mil">
-      <img src="novasimagem/IMG-20230510-WA0029.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-      <img src="img/bolo_de_kit_kat_4025_orig.jpg" style="width:100%" onclick="onClick(this)" alt="Scandinavian design">
-    </div>
-    <div class="w3-half">
-      <img src="novasimagem/IMG-20230510-WA0017.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-      <img src="novasimagem/IMG-20230510-WA0030.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-      <img src="novasimagem/IMG-20230510-WA0020.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo Mandioca">
-    </div>
-
-    <div class="w3-half">
-      <img src="img/bolo-chocolate-simples-1.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-      <img src="img/bolo-maria-colorida.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-      <img src="img/bolo_de_kit_kat_4025_orig.jpg" style="width:100%" onclick="onClick(this)" alt="Bolo de Cenoura 19 mil">
-      <img src="img/bolo_de_kit_kat_4025_orig.jpg" style="width:100%" onclick="onClick(this)" alt="O Encanto Irresistível do Bolo de Chocolate">
-    </div>
-  </div>
-
-  <!-- Modal for full size images on click-->
-  <div id="modal01" class="w3-modal w3-black" style="padding-top:0" onclick="this.style.display='none'">
-    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
-    <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64">
-      <img id="img01" class="w3-image">
-      <p id="caption"></p>
-    </div>
-  </div>
-
-  <!-- Services -->
-  <div class="w3-container" id="services" style="margin-top:75px">
-    <h1 class="w3-xxxlarge w3-text-red"><b>Nossos Serviços.</b></h1>
-    <hr style="width:50px;border:5px solid red" class="w3-round">
-    <p>Os nossos bolos são feitos com os melhores ingredientes e muito carinho para tornar a sua experiência deliciosa e memorável. Desde bolos clássicos até criações exclusivas, temos opções para todos os gostos e ocasiões, como aniversários, casamentos, chás de bebê, entre outros. Além disso, também oferecemos opções sem glúten e sem lactose para atender a diferentes restrições alimentares. Deixe-nos adoçar o seu dia com um dos nossos bolos artesanais!     <a href="tel:+24411987654321">Ligue agora!</a></p>
-
-
-  </div>
-  
-  <!-- Designers -->
-  <div class="w3-container" id="designers" style="margin-top:75px">
-    <h1 class="w3-xxxlarge w3-text-red"><b>Outros</b></h1>
-    <hr style="width:50px;border:5px solid red" class="w3-round">
-    
-<p>Além dos nossos deliciosos bolos, também oferecemos uma variedade de outros produtos de confeitaria para satisfazer o seu paladar. Temos cupcakes decorados, doces finos, tortas, sobremesas e muito mais. Todos os nossos produtos são feitos com ingredientes de qualidade e muito cuidado para garantir a sua satisfação. Além disso, também personalizamos os nossos produtos para atender às suas necessidades e expectativas, tornando a sua celebração ainda mais especial. Venha nos visitar e descubra a nossa variedade de produtos de confeitaria que irão deixar o seu paladar feliz!</p>
- 
-    </p>
-    <p><b>Our designers are thoughtfully chosen</b>:</p>
-  </div>
-
-  <!-- The Team -->
-  <div class="w3-row-padding ">
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/receita-brigadeiro-facil-rapido-fazer-1200x900.jpg" alt="John" style="width:100%">
-        <div class="w3-container">
-          <h3>Brigadeiro</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p> Desfrute da indulgência clássica com nosso brigadeiro tradicional. Feito com cacau de qualidade e leite condensado cremoso, cada mordida é uma homenagem ao sabor autêntico do Brasil. Perfeito para satisfazer os desejos.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/images.jfif" alt="Jane" style="width:100%">
-        <div class="w3-container">
-          <h3>Brigadeiro</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p> Eleve sua experiência com nosso brigadeiro gourmet. Com uma cobertura de cacau em pó premium e um recheio de chocolate belga derretido, cada mordida é uma explosão de sofisticação e prazer. Uma indulgência irresistível para os verdadeiros amantes de chocolate</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/brigadeiro-facil-e-rapido-nao-vai-ao-fogo.jpg" alt="Mike" style="width:100%">
-        <div class="w3-container">
-          <h3>Brigadeiro</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p> Deixe-se levar pela cremosidade do nosso brigadeiro de colher. Com uma textura suave e sedosa, é a escolha perfeita para aqueles momentos em que você deseja se deliciar sem se preocupar com a bagunça. Apenas uma colherada e você estará no paraíso do chocolate</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="w3-row-padding ">
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/Imagem WhatsApp 2024-03-24 às 22.06.44_dc8f1622.jpg" alt="John" style="width:100%">
-        <div class="w3-container">
-          <h3>Peito de Frango Recheado 10 mil</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/Imagem WhatsApp 2024-03-24 às 22.10.03_7baaf7d4.jpg" alt="John" style="width:100%">
-        <div class="w3-container">
-          <h3>Bolo de Cenoura 14 mil</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>O bolo de cenoura é uma sobremesa clássica e reconfortante, caracterizada pela combinação harmoniosa de cenoura ralada, açúcar, farinha e ovos. Com sua textura macia e sabor levemente adocicado, este bolo cativa paladares com seu toque único de rusticidade e indulgência caseira</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0027.jpg" alt="John" style="width:100%">
-        <div class="w3-container">
-          <h3>Cochinhas</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>Encante seus convidados com o irresistível sabor das coxinhas, um clássico da culinária brasileira. Com sua massa crocante e recheio suculento, cada mordida é uma explosão de sabores que elevam qualquer evento maravilhoso e deslumbrante, e agradavel   </p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="img/Imagem WhatsApp 2024-03-24 às 22.02.36_9dd3cce7.jpg" alt="John" style="width:100%">
-        <div class="w3-container">
-          <h3>Bolo de Jinguba Por apenas 19 mil Kwanzas</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>O bolo de jinguba é uma deliciosa iguaria originária da culinária angolana, conhecida também como bolo de amendoim. Feito a partir de uma mistura de farinha de trigo, açúcar, manteiga e amendoim triturado, este bolo apresenta uma textura única e um sabor rico e reconfortante.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0028.jpg" alt="Jane" style="width:100%">
-        <div class="w3-container">
-          <h3>Jane Doe</h3>
-          <p class="w3-opacity">Outros</p>
-          <p>Phasellus eget enim eu lectus faucibus vestibulum.im eu lectus faucibus vestibulum. im eu lectus faucibus vestibulum. im eu lectus faucibus vestibulum. im eu lectus faucibus vestibulum. im eu lectus faucibus vestibulum. im eu lectus faucibus vestibulum.  lectus faucibus   Suspendisse sodales pellentesque elementum.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0024.jpg" alt="Mike" style="width:100%">
-        <div class="w3-container">
-          <h3>Salgado por apenas 4 mil</h3>
-          <p class="w3-opacity">Architect</p>
-          <p></p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="w3-row-padding">
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0033.jpg" alt="John" style="width:100%">
-        <img src="" alt="">
-        <div class="w3-container">
-          <h3> bolo de abacaxi </h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>bolo de abacaxi é uma sobremesa irresistível que combina a doçura tropical do abacaxi com a maciez de uma massa de bolo delicadamente preparada. A camada de abacaxi caramelizado por cima adiciona uma explosão de sabor e um toque de acidez, equilibrando perfeitamente a doçura do bolo.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0018.jpg" alt="Jane" style="width:100%">
-        <div class="w3-container">
-          <h3>Salgado a duzia 4 mil</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
-        </div>
-      </div>
-    </div>
-    <div class="w3-col m4 w3-margin-bottom">
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0024.jpg" alt="Mike" style="width:100%">
-        <div class="w3-container">
-          <h3>Salgado a duzia 4 mil</h3>
-          <p class="w3-opacity">Dona Juliana</p>
-          <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
-        </div>
-      <div class="w3-light-grey">
-        <img src="novasimagem/IMG-20230510-WA0034.jpg" alt="Mike" style="width:100%">
-        <div class="w3-container">
-          <h3>Arroz de pato</h3>
-          <p class="w3-opacity">Architect</p>
-          <p>O arroz de pato é um prato tradicional da culinária portuguesa que consiste em arroz cozido com pedaços de pato desfiado e outros ingredientes, como chouriço, bacon, cebola, alho, ervilhas e azeitonas. O prato é geralmente preparado em camadas.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Packages / Pricing Tables -->
-  <div class="w3-container" id="packages" style="margin-top:75px">
-    <h1 class="w3-xxxlarge w3-text-red"><b>Preços</b></h1>
-    <hr style="width:50px;border:5px solid rgb(0, 0, 0)" class="w3-round">
-    <p>Some text our prices. Lorem ipsum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure</p>
-  </div>
-
-  <div class="w3-row-padding">
-    <div class="w3-half w3-margin-bottom">
-      <ul class="w3-ul w3-light-grey w3-center">
-        <li class="w3-dark-grey w3-xlarge w3-padding-32"></li>
-        <li class="w3-padding-16">Salgados a dozia 4 mil <img width="100px" src="novasimagem/IMG-20230510-WA0024.jpg" alt=""></li>
-        <li class="w3-padding-16">Bolo de abacaxi 17 mil <img width="100px" src="novasimagem/IMG-20230510-WA0033.jpg" alt=""></li>
-        <li class="w3-padding-16">Bolo de aniverário 19 mil <img width="100px"  src="img/bolo_de_kit_kat_4025_orig.jpg" alt=""></li>
-        <li class="w3-padding-16">Salgados a dozia 4 mil <img width="100px" src="novasimagem/IMG-20230510-WA0024.jpg" alt=""></li>
-        <li class="w3-padding-16">   Arroz de pato 13 mil  <img width="100px" src="novasimagem/IMG-20230510-WA0034.jpg" alt=""></li>
-   
-      
-      </ul>
-    </div>
-        
-    <div class="w3-half">
-      <ul class="w3-ul w3-light-grey w3-center">
-        <li class="w3-red w3-xlarge w3-padding-32"></li>
-        <li class="w3-padding-16">Bolo de chocolate 20 mil <img width="100px" src="img/bolo-chocolate-simples-1.jpg" alt=""></li>
-        <li class="w3-padding-16"> Bolo de chocolate 20 mil <img width="100px" src="img/bolo-de-aniversario-de-chocolate.jpg" alt=""></li>
-        <li class="w3-padding-16">Bolo de aniverário 19 mil <img width="100px"  src="img/bolo_de_kit_kat_4025_orig.jpg" alt=""></li>
-        <li class="w3-padding-16">Salgados a dozia 4 mil <img width="100px" src="" alt=""></li>
-        <li class="w3-padding-16">   Arroz de pato 13 mil  <img width="100px" src="img/" alt=""></li>
-          
-      </ul>
-    </div>
-  </div>
-  
-  <!-- Contact -->
-  <div class="w3-container" id="contact" style="margin-top:75px">
-    <h1 class="w3-xxxlarge w3-text-red"><b>Contacto.</b></h1>
-    <hr style="width:50px;border:5px solid red" class="w3-round">
-    <p>Quer  encomendar bolos deliciosos, Preencha o formulário e preencha-me com os detalhes :) Adoramos conhecer novas pessoas!</p>
-    <form action="/action_page.php" id="contactForm" target="_blank">
-      <div class="w3-section">
-        <label>Nome</label>
-        <input class="w3-input w3-border" type="text" id="name" name="Name" required>
-      </div>
-      <div class="w3-section">
-        <label>Email</label>
-        <input class="w3-input w3-border" type="text" id="email" name="Email" required>
-      </div>
-      <div class="w3-section">
-        <label>Menssagem</label>
-        <input class="w3-input w3-border" type="text" id="message" name="Message" required>
-      </div>
-      <button type="submit" class="w3-button w3-block w3-padding-large w3-red w3-margin-bottom">Enviar</button>
-    </form>  
-  </div>
-
-<!-- End page content -->
-</div>
-
-
-
-<script>
-
-  document.getElementById("contactForm").addEventListener("submit", function(event){
-    event.preventDefault(); // Evita o envio padrão do formulário
-    let name = document.getElementById("name").value;
-    let email = document.getElementById("email").value;
-    let message = document.getElementById("message").value;
-    
-    // Enviar mensagem para o celular
-    let phoneNumber = "927152537"; // Seu número de telefone aqui
-    let whatsappLink = "https://api.whatsapp.com/send?phone=" + phoneNumber + "&text=Nome:%20" + name + "%0AEmail:%20" + email + "%0AMensagem:%20" + message;
-    window.open(whatsappLink, "_blank");
-  });
-  
-
-</script>
-<!-- W3.CSS Container -->
-<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">Clesio Santos</a></p></div>
-
-<script>
-// Script to open and close sidebar
-function w3_open() {
-  document.getElementById("mySidebar").style.display = "block";
-  document.getElementById("myOverlay").style.display = "block";
-}
- 
-function w3_close() {
-  document.getElementById("mySidebar").style.display = "none";
-  document.getElementById("myOverlay").style.display = "none";
-}
-
-// Modal Image Gallery
-function onClick(element) {
-  document.getElementById("img01").src = element.src;
-  document.getElementById("modal01").style.display = "block";
-  var captionText = document.getElementById("caption");
-  captionText.innerHTML = element.alt;
-}
-</script>
-
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const text = `Olá, Dona Juliana! Meu nome é ${name}. Gostaria de encomendar: ${message}`;
+      window.open(`https://wa.me/244927152537?text=${encodeURIComponent(text)}`, '_blank');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
